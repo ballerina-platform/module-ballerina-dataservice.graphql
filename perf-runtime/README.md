@@ -1,0 +1,11 @@
+# Runtime for the GraphQL engine load tests
+
+The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
+
+- 1.19.3: `master` (da8745de), unchanged.
+- 1.19.4: `master` with the resource methods of a service type cached, and the default prefetch method name built
+  without a regular expression.
+
+The `Perf runtime` workflow adds them to the runtime artifact of `main` and uploads the result, which the load-test
+workflow takes as its distribution. The `ds_graphql_*_gq_*` tests keep one version each through their
+`Dependencies.toml`: `_gq_base` 1.19.3 and `_gq_a` 1.19.4.
