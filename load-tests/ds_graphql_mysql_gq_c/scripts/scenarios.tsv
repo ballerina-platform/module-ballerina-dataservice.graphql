@@ -1,0 +1,8 @@
+get_by_key	POST	/graphql	{"query": "{ salesOrder(id: ${__Random(1,ORDERS)}) { id status total placedOn customerId } }"}
+list_20	POST	/graphql	{"query": "{ salesOrders(size: 20, offset: ${__Random(0,1000)}) { items { id status total placedOn customerId } hasMore } }"}
+list_100	POST	/graphql	{"query": "{ salesOrders(size: 100, offset: ${__Random(0,1000)}) { items { id status total placedOn customerId } hasMore } }"}
+to_one	POST	/graphql	{"query": "{ salesOrder(id: ${__Random(1,ORDERS)}) { id status total customer { id name email country tier } } }"}
+wide_2_fields	POST	/graphql	{"query": "{ products(size: 100, offset: ${__Random(0,1000)}) { items { id name num01 } hasMore } }"}
+wide_all	POST	/graphql	{"query": "{ products(size: 100, offset: ${__Random(0,1000)}) { items { id name description attr01 attr02 attr03 attr04 attr05 attr06 attr07 attr08 attr09 attr10 attr11 attr12 attr13 attr14 num01 num02 num03 num04 num05 num06 num07 dec01 dec02 dec03 dec04 dec05 dec06 } hasMore } }"}
+create	POST	/graphql	{"query": "mutation { createCustomer(input: {id: ${__Random(10000000,2000000000)}, name: \"n\", email: \"e@example.com\", country: \"LK\", tier: 1}) { id } }"}
+patch	POST	/graphql	{"query": "mutation { updateCustomer(id: ${__Random(1,1000)}, input: {tier: ${__Random(1,4)}}) { id tier } }"}
