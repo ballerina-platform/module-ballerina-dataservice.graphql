@@ -3,6 +3,7 @@
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
 - 1.19.3: `master` (da8745de), unchanged.
+- 1.19.5: 1.19.4 with the field of an object type looked up by name (`_gq_b`).
 - 1.19.4: `master` with the resource methods of a service type cached, and the default prefetch method name built
   without a regular expression.
 
