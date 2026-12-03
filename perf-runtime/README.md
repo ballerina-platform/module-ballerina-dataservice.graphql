@@ -3,6 +3,7 @@
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
 - 1.19.3: `master` (da8745de), unchanged.
+- 1.19.9: 1.19.5 with fewer type tests and field searches for each field (`_gq_f`).
 - 1.19.8: `master` with the field of an object type looked up by name alone (`_gq_b_only`).
 - 1.19.7: 1.19.5 with the isolated methods of isolated objects called as concurrency-safe, so they run without the
   lock of non-isolated code (`_gq_d`). `_gq_e` is `_gq_d` with the root service and its resolvers marked `isolated`.
