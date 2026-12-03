@@ -1,0 +1,9 @@
+[ds_graphql_mysql_gq_b_only]
+host = "perf-db"
+port = 3306
+user = "root"
+password = "password"
+database = "perf"
+
+[ds_graphql_mysql_gq_b_only.dataserviceConfig]
+port = 9090
