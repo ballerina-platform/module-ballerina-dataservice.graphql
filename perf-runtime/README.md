@@ -3,6 +3,8 @@
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
 - 1.19.3: `master` (da8745de), unchanged.
+- 1.19.7: 1.19.5 with the isolated methods of isolated objects called as concurrency-safe, so they run without the
+  lock of non-isolated code (`_gq_d`). `_gq_e` is `_gq_d` with the root service and its resolvers marked `isolated`.
 - 1.19.6: 1.19.5 with the characters of a name read without a type test for each (`_gq_c`).
 - 1.19.5: 1.19.4 with the field of an object type looked up by name (`_gq_b`).
 - 1.19.4: `master` with the resource methods of a service type cached, and the default prefetch method name built
