@@ -1,0 +1,7 @@
+u_patch_first	POST	/graphql	{"query": "mutation { updateCustomer(id: ${__Random(1,1000)}, input: {tier: ${__Random(1,4)}}) { id tier } }"}
+u_patch_spread	POST	/graphql	{"query": "mutation { updateCustomer(id: ${__Random(1,10000)}, input: {tier: ${__Random(1,4)}}) { id tier } }"}
+u_patch_id	POST	/graphql	{"query": "mutation { updateCustomer(id: ${__Random(1,1000)}, input: {tier: ${__Random(1,4)}}) { id } }"}
+u_patch_u7@7	POST	/graphql	{"query": "mutation { updateCustomer(id: ${__Random(1,1000)}, input: {tier: ${__Random(1,4)}}) { id tier } }"}
+u_create	POST	/graphql	{"query": "mutation { createCustomer(input: {id: ${__Random(10000000,2000000000)}, name: \"n\", email: \"e@example.com\", country: \"LK\", tier: 1}) { id } }"}
+u_patch_after	POST	/graphql	{"query": "mutation { updateCustomer(id: ${__Random(1,1000)}, input: {tier: ${__Random(1,4)}}) { id tier } }"}
+u_get_by_key	POST	/graphql	{"query": "{ salesOrder(id: ${__Random(1,ORDERS)}) { id status total placedOn customerId } }"}
