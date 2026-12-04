@@ -3,6 +3,11 @@
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
 - 1.19.3: `master` (da8745de), unchanged.
+- 1.19.11: 1.19.9 with `@graphql:ResourceConfig {inline: true}`: an annotated resolver runs in the strand of its
+  parent, and one without arguments, interceptors, cache or prefetch method is called without a field object
+  (`_gq_inl`, `_gq_inl_rec`).
+- 1.19.10: 1.19.11 with the call without a field object turned off, so an annotated resolver only runs in the strand of
+  its parent (`_gq_inl_a`).
 - 1.19.9: 1.19.5 with fewer type tests and field searches for each field (`_gq_f`).
 - 1.19.8: `master` with the field of an object type looked up by name alone (`_gq_b_only`).
 - 1.19.7: 1.19.5 with the isolated methods of isolated objects called as concurrency-safe, so they run without the
