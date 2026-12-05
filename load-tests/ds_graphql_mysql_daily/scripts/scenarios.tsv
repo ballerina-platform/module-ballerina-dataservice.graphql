@@ -1,0 +1,6 @@
+get_by_key	POST	/graphql	{"query": "{ salesOrder(id: ${__Random(1,ORDERS)}) { id status total placedOn customerId } }"}
+list_20	POST	/graphql	{"query": "{ salesOrders(size: 20, offset: ${__Random(0,1000)}) { items { id status total placedOn customerId } hasMore } }"}
+to_one	POST	/graphql	{"query": "{ salesOrder(id: ${__Random(1,ORDERS)}) { id status total customer { id name email country tier } } }"}
+create	POST	/graphql	{"query": "mutation { createCustomer(input: {id: ${__Random(10000000,2000000000)}, name: \"n\", email: \"e@example.com\", country: \"LK\", tier: 1}) { id } }"}
+patch	POST	/graphql	{"query": "mutation { updateCustomer(id: ${__Random(1,1000)}, input: {tier: ${__Random(1,4)}}) { id tier } }"}
+to_many_20_u7@7	POST	/graphql	{"query": "{ salesOrders(size: 20, offset: ${__Random(0,1000)}) { items { id status total items { items { id sku quantity price salesorderId productId } hasMore } } hasMore } }"}
