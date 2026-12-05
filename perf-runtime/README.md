@@ -20,3 +20,9 @@ The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-g
 The `Perf runtime` workflow adds them to the runtime artifact of `main` and uploads the result, which the load-test
 workflow takes as its distribution. The `ds_graphql_*_gq_*` tests keep one version each through their
 `Dependencies.toml`: `_gq_base` 1.19.3 and `_gq_a` 1.19.4.
+
+Packages for the GraphQL against HTTP comparison (`ds_graphql_mysql_gq_vs`, `ds_http_mysql_vs`):
+
+- `ballerinax/persist.sql` 1.8.3: persist.sql#141 (to-many relations read in batches) at fefb83f; its native jar is in each
+  test's `libs/`.
+- `ballerina/dataservice.http` 0.1.1: the released HTTP data service, which the runtime of this repo does not hold.
