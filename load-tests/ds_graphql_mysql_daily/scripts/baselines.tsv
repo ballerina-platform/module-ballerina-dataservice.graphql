@@ -1,0 +1,7 @@
+# Scenario and req/s of cloud run 47540429319. A scenario fails the daily check below half of this figure.
+create	397.6
+get_by_key	644.3
+list_20	165.4
+patch	594.0
+to_many_20_u7	15.6
+to_one	413.3
