@@ -1,0 +1,2 @@
+get_by_key	GET	/api/salesOrders/${__Random(1,ORDERS)}	
+list_20	GET	/api/salesOrders?size=20&offset=${__Random(0,1000)}	

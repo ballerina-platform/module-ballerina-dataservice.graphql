@@ -1,0 +1,2 @@
+get_by_key	POST	/graphql	{"query": "{ salesOrder(id: ${__Random(1,ORDERS)}) { id status total placedOn customerId } }"}
+list_20	POST	/graphql	{"query": "{ salesOrders(size: 20, offset: ${__Random(0,1000)}) { items { id status total placedOn customerId } hasMore } }"}

@@ -1,0 +1,69 @@
+{
+  "organization": "ballerina",
+  "name": "graphql",
+  "version": "1.19.12",
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "authors": [
+    "Ballerina"
+  ],
+  "source_repository": "https://github.com/ballerina-platform/module-ballerina-graphql",
+  "keywords": [
+    "gql",
+    "network",
+    "query",
+    "service",
+    "Type/Connector",
+    "Type/Trigger",
+    "Area/Network \u0026 Protocols",
+    "Name/GraphQL"
+  ],
+  "export": [
+    "graphql",
+    "graphql.dataloader",
+    "graphql.subgraph"
+  ],
+  "include": [
+    "metadata"
+  ],
+  "icon": "docs/icon.png",
+  "ballerina_version": "2201.14.0",
+  "implementation_vendor": "WSO2",
+  "language_spec_version": "2024R1",
+  "platform": "java25",
+  "platformDependencies": [
+    {
+      "path": "platform/java25/graphql-native-1.19.12-SNAPSHOT.jar",
+      "artifactId": "graphql-native",
+      "groupId": "io.ballerina.stdlib",
+      "version": "1.19.12"
+    },
+    {
+      "path": "platform/java25/graphql-commons-1.19.12-SNAPSHOT.jar",
+      "artifactId": "graphql-commons",
+      "groupId": "io.ballerina.stdlib",
+      "version": "1.19.12"
+    }
+  ],
+  "graalvmCompatible": true,
+  "template": false,
+  "readme": "docs/README.md",
+  "modules": [
+    {
+      "name": "graphql.dataloader",
+      "export": true,
+      "description": "This module provides a way to load data from a data source with batching and caching capabilities."
+    },
+    {
+      "name": "graphql.subgraph",
+      "export": true,
+      "description": "This module provides a way to create a subgraphs for a federated GraphQL service"
+    },
+    {
+      "name": "graphql.parser",
+      "export": false,
+      "description": "The GraphQL document parser module"
+    }
+  ]
+}
