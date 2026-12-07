@@ -2,6 +2,10 @@
 
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
+- 1.19.17: 1.19.16 with #2634 (a validated operation of a cached document reused with other variable values, keyed by the
+  normal cache key) (`_gq_fy`).
+- 1.19.16: `master` with #2637, #2636, #2624, #2626 (with the field map of #2625) and #2629, and the `lang.regexp` import
+  that none of them uses removed (`_gq_fx`).
 - 1.19.3: `master` (da8745de), unchanged.
 - 1.19.11: 1.19.9 with `@graphql:ResourceConfig {inline: true}`: an annotated resolver runs in the strand of its
   parent, and one without arguments, interceptors, cache or prefetch method is called without a field object
