@@ -81,6 +81,6 @@ mutation {
 }
 ```
 
-The filter operators are `eq`, `ne`, `anyOf`, `lt`, `lte`, `gt`, `gte`, `contains`, `startsWith` and `isNull`. The page size is `100` by default and at most `1000`.
+The filter operators are `eq`, `ne`, `anyOf`, `lt`, `lte`, `gt`, `gte`, `contains`, `startsWith` and `isNull`. Without `size`, a page holds `pageSize` records, `100` by default, and `size` is at most `maxPageSize`, `1000` by default; both are runtime settings.
 
 For the details, see the [specification](https://github.com/ballerina-platform/module-ballerina-dataservice.graphql/blob/main/docs/spec/spec.md).
