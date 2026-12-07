@@ -2,6 +2,10 @@
 
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
+- 1.19.19: 1.19.17 with the exact-text document cache key of the closed #2632, also used for the validated operations
+  (`_gq_ft`).
+- 1.19.18: 1.19.17 with the operation rebuild and argument hash skips of the closed #2635, without its strand change
+  (`_gq_fo`).
 - 1.19.17: 1.19.16 with #2634 (a validated operation of a cached document reused with other variable values, keyed by the
   normal cache key) (`_gq_fy`).
 - 1.19.16: `master` with #2637, #2636, #2624, #2626 (with the field map of #2625) and #2629, and the `lang.regexp` import
