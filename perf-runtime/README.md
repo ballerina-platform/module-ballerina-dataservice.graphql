@@ -2,6 +2,9 @@
 
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
+- 1.19.21: 1.19.20 without #2629, for a service without `inline` (`_gq_nn`).
+- 1.19.20: `master` with #2624 merged (f4ea81db), and #2637, #2636, #2626 after review, #2629, #2634 and #2632 on top,
+  with the `lang.regexp` import that none of them uses removed (`_gq_nt`).
 - 1.19.19: 1.19.17 with the exact-text document cache key of the closed #2632, also used for the validated operations
   (`_gq_ft`).
 - 1.19.18: 1.19.17 with the operation rebuild and argument hash skips of the closed #2635, without its strand change
