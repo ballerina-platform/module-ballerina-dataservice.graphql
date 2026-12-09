@@ -2,6 +2,10 @@
 
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
+- 1.19.27: `master` (eebae294) with #2629 at c4574163, for a service with `inline` (`_gq_bi`) and without (`_gq_bn`).
+- 1.19.26: `master` (eebae294) with #2634 at 662a386d and #2632 at 07dd1d2f (`_gq_bt`).
+- 1.19.25: `master` (eebae294) with #2634 at 662a386d (`_gq_bp`).
+- 1.19.24: `master` (eebae294) (`_gq_b0`).
 - 1.19.23: `master` (e1299618), for a service without `inline` (`_gq_m0`).
 - 1.19.22: `master` (e1299618) with #2629 at 533d0d82, for a service with `inline` (`_gq_mi`) and without
   (`_gq_mn`).
