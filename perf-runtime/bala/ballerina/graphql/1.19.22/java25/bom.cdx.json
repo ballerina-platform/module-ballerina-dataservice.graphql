@@ -1,0 +1,1815 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:92388322-6b77-3289-9456-c3be22a3e576",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:ballerina/ballerina/graphql@1.19.22",
+      "group": "ballerina",
+      "name": "graphql",
+      "version": "1.19.22",
+      "purl": "pkg:ballerina/ballerina/graphql@1.19.22"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/file/org.wso2.transport.local-file-system-6.0.55.jar/e2b9a436da5bb777636051c59702c2d8d30513091368aa41a17fa5c4c099383b",
+      "name": "org.wso2.transport.local-file-system-6.0.55.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e2b9a436da5bb777636051c59702c2d8d30513091368aa41a17fa5c4c099383b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/graphql/compiler-plugin/graphql-commons-1.19.22-SNAPSHOT.jar",
+      "name": "graphql-commons-1.19.22-SNAPSHOT.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "450c9bcd054d0800569a20792322b48976275a6c6c1fca284a9f55d56cb8ad98"
+        }
+      ],
+      "properties": [
+        {
+          "name": "ballerina:jar:role",
+          "value": "compiler-plugin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/graphql/compiler-plugin/graphql-compiler-plugin-1.19.22-SNAPSHOT.jar",
+      "name": "graphql-compiler-plugin-1.19.22-SNAPSHOT.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e9e23ddf922a86a949075f542dc4e960d7336285987b18cc85b26b73abff6606"
+        }
+      ],
+      "properties": [
+        {
+          "name": "ballerina:jar:role",
+          "value": "compiler-plugin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-linux-aarch_64.jar/610f92fa30ee2a4f5022ddb005728b6914b53101de195a99266f526ce1aeda1e",
+      "name": "netty-tcnative-boringssl-static-2.0.84.Final-linux-aarch_64.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "610f92fa30ee2a4f5022ddb005728b6914b53101de195a99266f526ce1aeda1e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-linux-x86_64.jar/19d7cd7c3081c80ebe417af870e2fe62be1ca5969683d9cd402bb3ebc754d257",
+      "name": "netty-tcnative-boringssl-static-2.0.84.Final-linux-x86_64.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "19d7cd7c3081c80ebe417af870e2fe62be1ca5969683d9cd402bb3ebc754d257"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-osx-aarch_64.jar/00e078d2296c987206a10a40bcc2328800e2233b1517a8254ed324a223301206",
+      "name": "netty-tcnative-boringssl-static-2.0.84.Final-osx-aarch_64.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "00e078d2296c987206a10a40bcc2328800e2233b1517a8254ed324a223301206"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-osx-x86_64.jar/06131177483011b3fc5c7a6636da89df53551cca0ea0f843b3f2fbf932c147ec",
+      "name": "netty-tcnative-boringssl-static-2.0.84.Final-osx-x86_64.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "06131177483011b3fc5c7a6636da89df53551cca0ea0f843b3f2fbf932c147ec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-windows-x86_64.jar/1aed01f988166b8c9c16381f885e5c521652167789b9d822e84f9992f9c1bae0",
+      "name": "netty-tcnative-boringssl-static-2.0.84.Final-windows-x86_64.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1aed01f988166b8c9c16381f885e5c521652167789b9d822e84f9992f9c1bae0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/observe/observe-native-1.8.0.jar/bc7008ebde58ed109355ce521f843f23bb52210c9860b5eb2163c56b5a1fcd86",
+      "name": "observe-native-1.8.0.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bc7008ebde58ed109355ce521f843f23bb52210c9860b5eb2163c56b5a1fcd86"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/auth@2.14.1",
+      "group": "ballerina",
+      "name": "auth",
+      "version": "2.14.1",
+      "purl": "pkg:ballerina/ballerina/auth@2.14.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/cache@3.10.1",
+      "group": "ballerina",
+      "name": "cache",
+      "version": "3.10.1",
+      "purl": "pkg:ballerina/ballerina/cache@3.10.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/constraint@1.7.1",
+      "group": "ballerina",
+      "name": "constraint",
+      "version": "1.7.1",
+      "purl": "pkg:ballerina/ballerina/constraint@1.7.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/crypto@2.13.0",
+      "group": "ballerina",
+      "name": "crypto",
+      "version": "2.13.0",
+      "purl": "pkg:ballerina/ballerina/crypto@2.13.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/data.jsondata@1.1.5",
+      "group": "ballerina",
+      "name": "data.jsondata",
+      "version": "1.1.5",
+      "purl": "pkg:ballerina/ballerina/data.jsondata@1.1.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/file@1.14.0",
+      "group": "ballerina",
+      "name": "file",
+      "version": "1.14.0",
+      "purl": "pkg:ballerina/ballerina/file@1.14.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/http@2.18.0",
+      "group": "ballerina",
+      "name": "http",
+      "version": "2.18.0",
+      "purl": "pkg:ballerina/ballerina/http@2.18.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/io@1.8.2",
+      "group": "ballerina",
+      "name": "io",
+      "version": "1.8.2",
+      "purl": "pkg:ballerina/ballerina/io@1.8.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+      "group": "ballerina",
+      "name": "jballerina.java",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/jballerina.java@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/jwt@2.15.2",
+      "group": "ballerina",
+      "name": "jwt",
+      "version": "2.15.2",
+      "purl": "pkg:ballerina/ballerina/jwt@2.15.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.__internal@0.0.0",
+      "group": "ballerina",
+      "name": "lang.__internal",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.__internal@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.array@0.0.0",
+      "group": "ballerina",
+      "name": "lang.array",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.array@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.decimal@0.0.0",
+      "group": "ballerina",
+      "name": "lang.decimal",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.decimal@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.int@0.0.0",
+      "group": "ballerina",
+      "name": "lang.int",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.int@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.object@0.0.0",
+      "group": "ballerina",
+      "name": "lang.object",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.object@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.regexp@0.0.0",
+      "group": "ballerina",
+      "name": "lang.regexp",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.regexp@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.runtime@0.0.0",
+      "group": "ballerina",
+      "name": "lang.runtime",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.runtime@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.string@0.0.0",
+      "group": "ballerina",
+      "name": "lang.string",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.string@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.value@0.0.0",
+      "group": "ballerina",
+      "name": "lang.value",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.value@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/log@2.17.1",
+      "group": "ballerina",
+      "name": "log",
+      "version": "2.17.1",
+      "purl": "pkg:ballerina/ballerina/log@2.17.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/mime@2.12.3",
+      "group": "ballerina",
+      "name": "mime",
+      "version": "2.12.3",
+      "purl": "pkg:ballerina/ballerina/mime@2.12.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/oauth2@2.15.1",
+      "group": "ballerina",
+      "name": "oauth2",
+      "version": "2.15.1",
+      "purl": "pkg:ballerina/ballerina/oauth2@2.15.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/observe@1.8.0",
+      "group": "ballerina",
+      "name": "observe",
+      "version": "1.8.0",
+      "purl": "pkg:ballerina/ballerina/observe@1.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/os@1.10.2",
+      "group": "ballerina",
+      "name": "os",
+      "version": "1.10.2",
+      "purl": "pkg:ballerina/ballerina/os@1.10.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/task@2.11.3",
+      "group": "ballerina",
+      "name": "task",
+      "version": "2.11.3",
+      "purl": "pkg:ballerina/ballerina/task@2.11.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/time@2.8.3",
+      "group": "ballerina",
+      "name": "time",
+      "version": "2.8.3",
+      "purl": "pkg:ballerina/ballerina/time@2.8.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/url@2.6.4",
+      "group": "ballerina",
+      "name": "url",
+      "version": "2.6.4",
+      "purl": "pkg:ballerina/ballerina/url@2.6.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/uuid@1.10.1",
+      "group": "ballerina",
+      "name": "uuid",
+      "version": "1.10.1",
+      "purl": "pkg:ballerina/ballerina/uuid@1.10.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/websocket@2.16.0",
+      "group": "ballerina",
+      "name": "websocket",
+      "version": "2.16.0",
+      "purl": "pkg:ballerina/ballerina/websocket@2.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/at.yawk.lz4/lz4-java@1.11.4",
+      "group": "at.yawk.lz4",
+      "name": "lz4-java",
+      "version": "1.11.4",
+      "purl": "pkg:maven/at.yawk.lz4/lz4-java@1.11.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "58c8e0b813960d2a248e050c353baea73139b48a2ffc55382d42c69707e17325"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+      "group": "com.jayway.jsonpath",
+      "name": "json-path",
+      "version": "2.9.0",
+      "purl": "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "11a9ee6f88bb31f1450108d1cf6441377dec84aca075eb6bb2343be157575bea"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/commons-pool.wso2/commons-pool@1.5.6.wso2v1",
+      "group": "commons-pool.wso2",
+      "name": "commons-pool",
+      "version": "1.5.6.wso2v1",
+      "purl": "pkg:maven/commons-pool.wso2/commons-pool@1.5.6.wso2v1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "55abc4ca9981fda86138faead7af1d3fe2d6d6e4e8cf62e943f1eb877591142f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.lib/jsondata-native@1.1.5",
+      "group": "io.ballerina.lib",
+      "name": "jsondata-native",
+      "version": "1.1.5",
+      "purl": "pkg:maven/io.ballerina.lib/jsondata-native@1.1.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fbb103ab8f777d46f9b440fd19dd15452d5f589a870a14779c0d12ac35718bbd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/auth-native@2.14.1",
+      "group": "io.ballerina.stdlib",
+      "name": "auth-native",
+      "version": "2.14.1",
+      "purl": "pkg:maven/io.ballerina.stdlib/auth-native@2.14.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "21ac0494f5b5e3468de4e2237fed12f55fd8ef097498058517c4d2109ac6e6f0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/cache-native@3.10.1",
+      "group": "io.ballerina.stdlib",
+      "name": "cache-native",
+      "version": "3.10.1",
+      "purl": "pkg:maven/io.ballerina.stdlib/cache-native@3.10.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "abd7e8fc68457dfdeb20e62e1ef880f3c2da8b38940ddfe8b7148980f39f1cf9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.0",
+      "group": "io.ballerina.stdlib",
+      "name": "constraint-native",
+      "version": "1.7.0",
+      "purl": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "abd88f460a835552d6863bfddb4fd0e3665c36c7f690956e551215fe1b15b9c6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.1",
+      "group": "io.ballerina.stdlib",
+      "name": "constraint-native",
+      "version": "1.7.1",
+      "purl": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e6e4a4a4471db09b77bbd606d9965ed9e71e240915df8885db7ad05282c61963"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/crypto-native@2.13.0",
+      "group": "io.ballerina.stdlib",
+      "name": "crypto-native",
+      "version": "2.13.0",
+      "purl": "pkg:maven/io.ballerina.stdlib/crypto-native@2.13.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6eb89f190650616e475dd6dfcc7e913c9b0d86add4cf8ad706a18e7a1a5cd36b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/file-native@1.14.0",
+      "group": "io.ballerina.stdlib",
+      "name": "file-native",
+      "version": "1.14.0",
+      "purl": "pkg:maven/io.ballerina.stdlib/file-native@1.14.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "05f5049c1d8b8fabf655dc72341776bc53d024719954c55ea5e8c0c06389e9e2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/graphql-commons@1.19.22",
+      "group": "io.ballerina.stdlib",
+      "name": "graphql-commons",
+      "version": "1.19.22",
+      "purl": "pkg:maven/io.ballerina.stdlib/graphql-commons@1.19.22",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "450c9bcd054d0800569a20792322b48976275a6c6c1fca284a9f55d56cb8ad98"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/graphql-native@1.19.22",
+      "group": "io.ballerina.stdlib",
+      "name": "graphql-native",
+      "version": "1.19.22",
+      "purl": "pkg:maven/io.ballerina.stdlib/graphql-native@1.19.22",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "24c96622f600dedc6a7bf2ab2aba70839095e008034e18946fc4e59837278c05"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/http-native@2.18.0",
+      "group": "io.ballerina.stdlib",
+      "name": "http-native",
+      "version": "2.18.0",
+      "purl": "pkg:maven/io.ballerina.stdlib/http-native@2.18.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6b737dd9833d7d6e8819df9609506f1ddaff8122ef90bd42fdb538500f24f713"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/io-compiler-plugin@1.8.2",
+      "group": "io.ballerina.stdlib",
+      "name": "io-compiler-plugin",
+      "version": "1.8.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/io-compiler-plugin@1.8.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bd1516bd20dc7abeacb91096c81554998ed76d32d8e5cfe1cd3c37f464d43ba5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/io-native@1.8.0",
+      "group": "io.ballerina.stdlib",
+      "name": "io-native",
+      "version": "1.8.0",
+      "purl": "pkg:maven/io.ballerina.stdlib/io-native@1.8.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "25bee4ec8d1e43ac74ef00b25450b825c95f2b168d7c275f88a17706de71373a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/io-native@1.8.2",
+      "group": "io.ballerina.stdlib",
+      "name": "io-native",
+      "version": "1.8.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/io-native@1.8.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cf0446a3a16d76d16683b2975297a5dd171140675e89471536d7093bc8e800b2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/jwt-native@2.15.2",
+      "group": "io.ballerina.stdlib",
+      "name": "jwt-native",
+      "version": "2.15.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/jwt-native@2.15.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eece53d9e39ebd64f61f2a17077575cd351a34b4f70bc1ec3c8ed4f00ba50c37"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/log-compiler-plugin@2.17.1",
+      "group": "io.ballerina.stdlib",
+      "name": "log-compiler-plugin",
+      "version": "2.17.1",
+      "purl": "pkg:maven/io.ballerina.stdlib/log-compiler-plugin@2.17.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e65d00d66aaac9f1bffa9618a833af74ba12f0722d13ba3c10e8372fa302fc64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/log-native@2.17.1",
+      "group": "io.ballerina.stdlib",
+      "name": "log-native",
+      "version": "2.17.1",
+      "purl": "pkg:maven/io.ballerina.stdlib/log-native@2.17.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "136747439b7fff5ab687e94a1b3990e6cab9d0e3946a0b199de4f4bae9cbdc99"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/mime-native@2.12.2",
+      "group": "io.ballerina.stdlib",
+      "name": "mime-native",
+      "version": "2.12.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/mime-native@2.12.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aa74bf03ee9905cf42cd4fdd5fe85aaacc0875d4eb77b25e7badb84f0da076e4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/mime-native@2.12.3",
+      "group": "io.ballerina.stdlib",
+      "name": "mime-native",
+      "version": "2.12.3",
+      "purl": "pkg:maven/io.ballerina.stdlib/mime-native@2.12.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "17e5672a73d50018f02c55a282141b93a035a816a0782bea58d9dd0ca17860d9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/oauth2-native@2.15.1",
+      "group": "io.ballerina.stdlib",
+      "name": "oauth2-native",
+      "version": "2.15.1",
+      "purl": "pkg:maven/io.ballerina.stdlib/oauth2-native@2.15.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1868af2a60aec311aa7bb2485406199a856b693c97a1776bd34974b1ef0f673a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/os-compiler-plugin@1.10.2",
+      "group": "io.ballerina.stdlib",
+      "name": "os-compiler-plugin",
+      "version": "1.10.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/os-compiler-plugin@1.10.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a6eb3b5b06b3bebacf7387cac21308d677e50df4a8f1200372d48add659fb813"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/os-native@1.10.2",
+      "group": "io.ballerina.stdlib",
+      "name": "os-native",
+      "version": "1.10.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/os-native@1.10.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f7db2c4fa8f3d33cd1968fda012705006627643854eb0b16c85f197b53a037b5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/os-test-utils@1.10.2",
+      "group": "io.ballerina.stdlib",
+      "name": "os-test-utils",
+      "version": "1.10.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/os-test-utils@1.10.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3bf8d23c6ed0b6bc8bf2b2fad96e43c57fe287203ca85d53fc21ec0d9811c226"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/task-native@2.11.3",
+      "group": "io.ballerina.stdlib",
+      "name": "task-native",
+      "version": "2.11.3",
+      "purl": "pkg:maven/io.ballerina.stdlib/task-native@2.11.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dcb737986fd1039e46c5533ec9099c2d3a9a39cb13c47cd9d8d13b46d05dbb33"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/time-native@2.8.3",
+      "group": "io.ballerina.stdlib",
+      "name": "time-native",
+      "version": "2.8.3",
+      "purl": "pkg:maven/io.ballerina.stdlib/time-native@2.8.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aaa9c336343e296b5d459a4581c8d0a1b2456ca3890deb86d7c151ebeef3ef84"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/url-native@2.6.4",
+      "group": "io.ballerina.stdlib",
+      "name": "url-native",
+      "version": "2.6.4",
+      "purl": "pkg:maven/io.ballerina.stdlib/url-native@2.6.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f1d5dc97d4a4802e4c51b65c270f7191baac91bb2b6c37e5460c9b010f9559cb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/websocket-native@2.16.0",
+      "group": "io.ballerina.stdlib",
+      "name": "websocket-native",
+      "version": "2.16.0",
+      "purl": "pkg:maven/io.ballerina.stdlib/websocket-native@2.16.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "69472c3c6e8afae7b3555c933337c586911ee8dceffe25cfa182f2b9b8cdd96a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-buffer@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-buffer",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-buffer@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fdf236d2b76aa9710684401fdad7dff9dec56e43da5d39172c9a55ba5f14b360"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-base@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-codec-base",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-base@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7e4612bead7ba88ac6f7908fa722f90ad6835ea96505c9e40b2f93686c1f61f3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-compression@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-codec-compression",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-compression@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9d8a4b9a6a2a166ec5a4bbe51a78b4f6a726457c51d81495743c7e7ccb9f4765"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-dns@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-codec-dns",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-dns@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6f4b6da1483a82a637804740c2fb61385c9337a5e7ae5e357720cc03ba60b728"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-http2@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-codec-http2",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-http2@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a45a2b06c377b9c87c21ae2b37f04c8d808192590a73d977e7a60fd59921f283"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-http@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-codec-http",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-http@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2d50765eb58591ce35146c54ca032a257808d2165d8985a8522c70ea1470e8d7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-codec-socks@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-codec-socks",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-codec-socks@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "25dea7bc1ad990ab8959065f0690b63574d8db4f51033cd98458fc84c59367f3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-common@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-common",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-common@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5d97cae5669685872339698efe13f74fe3cdb2dccdb36963b2352bd95acf7070"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-handler-proxy@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-handler-proxy",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-handler-proxy@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d7786de71c0d405b80b4262e0c585618e6f20e7fd3188cb4f599ffc4029ee9ea"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-handler-ssl-ocsp@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-handler-ssl-ocsp",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-handler-ssl-ocsp@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "df5b317e5333390a897945e6489f8662b3c47eec43631a84cd809348e1c1898c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-handler@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-handler",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-handler@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6d5a08d9dd6d7d0211202e22dbb1629b23a62550335c7e80892da1d4cb115540"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-resolver-dns@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-resolver-dns",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-resolver-dns@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7dd3ec96bef04abc91a0f461f8acc19ebc0738c257ea653aea9dd0ad67b3b1ce"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-resolver@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-resolver",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-resolver@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "68373ec544cf769ba17bf2ef455166d98f2c260dff536edf35ef57067a9c155f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-tcnative-boringssl-static@2.0.84.Final",
+      "group": "io.netty",
+      "name": "netty-tcnative-boringssl-static",
+      "version": "2.0.84.Final",
+      "purl": "pkg:maven/io.netty/netty-tcnative-boringssl-static@2.0.84.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "15fe111906d28b1075da6362db6b76590b232dd400e1401cf4af36fc4f321add"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-tcnative-classes@2.0.84.Final",
+      "group": "io.netty",
+      "name": "netty-tcnative-classes",
+      "version": "2.0.84.Final",
+      "purl": "pkg:maven/io.netty/netty-tcnative-classes@2.0.84.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7a4437abf98b0cec053af4443fe321177d2cfccfec7bcad4e7d8b75571bbec4d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-transport-native-unix-common@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-transport-native-unix-common",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-transport-native-unix-common@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cada7023d09136af128511ca94421d69dc84d0f1f64c9e1f127a1271bb62932a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.netty/netty-transport@4.2.18.Final",
+      "group": "io.netty",
+      "name": "netty-transport",
+      "version": "4.2.18.Final",
+      "purl": "pkg:maven/io.netty/netty-transport@4.2.18.Final",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eac4f12068db4489e60c6520fad663e5d872f0436a7c641aa9e08db649947863"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.43.0",
+      "group": "io.opentelemetry.semconv",
+      "name": "opentelemetry-semconv",
+      "version": "1.43.0",
+      "purl": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.43.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "40e0776423dcad5c9c81e744ddeb8b1b9dca932fe597234dddb7fd045823febd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-common@1.65.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-sdk-common",
+      "version": "1.65.0",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-sdk-common@1.65.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b7756881df140002c4cf523931ac6cb77a98f2d4386a7a59f4d3c64dac9f051a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-testing@1.65.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-sdk-testing",
+      "version": "1.65.0",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-sdk-testing@1.65.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d661ea152ec9eef40996d3e27c5b9da3f7021afee2f826edaad2d0131f571bbb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-trace@1.65.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-sdk-trace",
+      "version": "1.65.0",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-sdk-trace@1.65.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fe479a975bbe1a5989c37866ea065204230ab835025c7da992cf906536504055"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/jakarta.activation/jakarta.activation-api@2.0.1",
+      "group": "jakarta.activation",
+      "name": "jakarta.activation-api",
+      "version": "2.0.1",
+      "purl": "pkg:maven/jakarta.activation/jakarta.activation-api@2.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "118e66670e3b0baaad3c98cfec8147f6961e0665dde940d605020f2290e461c3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/net.minidev.json/accessors-smart@2.4.7",
+      "group": "net.minidev.json",
+      "name": "accessors-smart",
+      "version": "2.4.7",
+      "purl": "pkg:maven/net.minidev.json/accessors-smart@2.4.7",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef5103429f101f7e3ff62f3a182342720439eaea43d2eed3119bba770bb202a9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/net.minidev.json/json-smart@2.4.11",
+      "group": "net.minidev.json",
+      "name": "json-smart",
+      "version": "2.4.11",
+      "purl": "pkg:maven/net.minidev.json/json-smart@2.4.11",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f2ffb40160d85a246b4a4337edcaf812db2811af075f2de9e285f0be998a2ee0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.85",
+      "group": "org.bouncycastle",
+      "name": "bcpg-jdk18on",
+      "version": "1.85",
+      "purl": "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.85",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "39426367dc247dfaae9b1253457a39298b6b9a6c28a39b908bca829e315323dd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.85",
+      "group": "org.bouncycastle",
+      "name": "bcpkix-jdk18on",
+      "version": "1.85",
+      "purl": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.85",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c9f82b2d4e99c4bbdfccf684e52cc06ea06a0b567bfd0d08f9c5a3f417055996"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.85",
+      "group": "org.bouncycastle",
+      "name": "bcprov-jdk18on",
+      "version": "1.85",
+      "purl": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.85",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "20af26bf6060bb8005cc2389916812c1e0e998dc48d2ced7131b89461b54cff7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.85",
+      "group": "org.bouncycastle",
+      "name": "bcutil-jdk18on",
+      "version": "1.85",
+      "purl": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.85",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "590f55ed5d68529239898a4a5c4f730b6e37f45d1cfa3fbe51f8485abe32c42d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.jvnet.mimepull/mimepull@1.9.11",
+      "group": "org.jvnet.mimepull",
+      "name": "mimepull",
+      "version": "1.9.11",
+      "purl": "pkg:maven/org.jvnet.mimepull/mimepull@1.9.11",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "58a29baedb4d7affdcc35624f3fd0674b6de3fbb188afb8515ae1b52ffedaf69"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.quartz-scheduler/quartz@2.3.2",
+      "group": "org.quartz-scheduler",
+      "name": "quartz",
+      "version": "2.3.2",
+      "purl": "pkg:maven/org.quartz-scheduler/quartz@2.3.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "639c6a675bc472e1568df9d8c954ff702da6f83ed27da0ff9a7bd12ed73b8bf0"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "ballerina:jar/ballerina/file/org.wso2.transport.local-file-system-6.0.55.jar/e2b9a436da5bb777636051c59702c2d8d30513091368aa41a17fa5c4c099383b",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/graphql/compiler-plugin/graphql-commons-1.19.22-SNAPSHOT.jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/graphql/compiler-plugin/graphql-compiler-plugin-1.19.22-SNAPSHOT.jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-linux-aarch_64.jar/610f92fa30ee2a4f5022ddb005728b6914b53101de195a99266f526ce1aeda1e",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-linux-x86_64.jar/19d7cd7c3081c80ebe417af870e2fe62be1ca5969683d9cd402bb3ebc754d257",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-osx-aarch_64.jar/00e078d2296c987206a10a40bcc2328800e2233b1517a8254ed324a223301206",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-osx-x86_64.jar/06131177483011b3fc5c7a6636da89df53551cca0ea0f843b3f2fbf932c147ec",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-windows-x86_64.jar/1aed01f988166b8c9c16381f885e5c521652167789b9d822e84f9992f9c1bae0",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/observe/observe-native-1.8.0.jar/bc7008ebde58ed109355ce521f843f23bb52210c9860b5eb2163c56b5a1fcd86",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/auth@2.14.1",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/crypto@2.13.0",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.array@0.0.0",
+        "pkg:ballerina/ballerina/lang.string@0.0.0",
+        "pkg:ballerina/ballerina/log@2.17.1",
+        "pkg:maven/io.ballerina.stdlib/auth-native@2.14.1"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/cache@3.10.1",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/constraint@1.7.1",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/task@2.11.3",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:maven/io.ballerina.stdlib/cache-native@3.10.1"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/constraint@1.7.1",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.1"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/crypto@2.13.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:maven/io.ballerina.stdlib/crypto-native@2.13.0",
+        "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.85",
+        "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.85",
+        "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.85",
+        "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.85"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/data.jsondata@1.1.5",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.object@0.0.0",
+        "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+        "pkg:maven/io.ballerina.lib/jsondata-native@1.1.5",
+        "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.0",
+        "pkg:maven/net.minidev.json/accessors-smart@2.4.7",
+        "pkg:maven/net.minidev.json/json-smart@2.4.11"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/file@1.14.0",
+      "dependsOn": [
+        "ballerina:jar/ballerina/file/org.wso2.transport.local-file-system-6.0.55.jar/e2b9a436da5bb777636051c59702c2d8d30513091368aa41a17fa5c4c099383b",
+        "pkg:ballerina/ballerina/io@1.8.2",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/os@1.10.2",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:maven/io.ballerina.stdlib/file-native@1.14.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/graphql@1.19.22",
+      "dependsOn": [
+        "ballerina:jar/ballerina/graphql/compiler-plugin/graphql-commons-1.19.22-SNAPSHOT.jar",
+        "ballerina:jar/ballerina/graphql/compiler-plugin/graphql-compiler-plugin-1.19.22-SNAPSHOT.jar",
+        "pkg:ballerina/ballerina/auth@2.14.1",
+        "pkg:ballerina/ballerina/cache@3.10.1",
+        "pkg:ballerina/ballerina/crypto@2.13.0",
+        "pkg:ballerina/ballerina/file@1.14.0",
+        "pkg:ballerina/ballerina/http@2.18.0",
+        "pkg:ballerina/ballerina/io@1.8.2",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/jwt@2.15.2",
+        "pkg:ballerina/ballerina/lang.array@0.0.0",
+        "pkg:ballerina/ballerina/lang.regexp@0.0.0",
+        "pkg:ballerina/ballerina/lang.runtime@0.0.0",
+        "pkg:ballerina/ballerina/lang.value@0.0.0",
+        "pkg:ballerina/ballerina/log@2.17.1",
+        "pkg:ballerina/ballerina/mime@2.12.3",
+        "pkg:ballerina/ballerina/oauth2@2.15.1",
+        "pkg:ballerina/ballerina/observe@1.8.0",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:ballerina/ballerina/uuid@1.10.1",
+        "pkg:ballerina/ballerina/websocket@2.16.0",
+        "pkg:maven/io.ballerina.stdlib/graphql-commons@1.19.22",
+        "pkg:maven/io.ballerina.stdlib/graphql-native@1.19.22"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/http@2.18.0",
+      "dependsOn": [
+        "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-linux-aarch_64.jar/610f92fa30ee2a4f5022ddb005728b6914b53101de195a99266f526ce1aeda1e",
+        "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-linux-x86_64.jar/19d7cd7c3081c80ebe417af870e2fe62be1ca5969683d9cd402bb3ebc754d257",
+        "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-osx-aarch_64.jar/00e078d2296c987206a10a40bcc2328800e2233b1517a8254ed324a223301206",
+        "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-osx-x86_64.jar/06131177483011b3fc5c7a6636da89df53551cca0ea0f843b3f2fbf932c147ec",
+        "ballerina:jar/ballerina/http/netty-tcnative-boringssl-static-2.0.84.Final-windows-x86_64.jar/1aed01f988166b8c9c16381f885e5c521652167789b9d822e84f9992f9c1bae0",
+        "pkg:ballerina/ballerina/auth@2.14.1",
+        "pkg:ballerina/ballerina/cache@3.10.1",
+        "pkg:ballerina/ballerina/constraint@1.7.1",
+        "pkg:ballerina/ballerina/crypto@2.13.0",
+        "pkg:ballerina/ballerina/data.jsondata@1.1.5",
+        "pkg:ballerina/ballerina/file@1.14.0",
+        "pkg:ballerina/ballerina/io@1.8.2",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/jwt@2.15.2",
+        "pkg:ballerina/ballerina/lang.array@0.0.0",
+        "pkg:ballerina/ballerina/lang.decimal@0.0.0",
+        "pkg:ballerina/ballerina/lang.int@0.0.0",
+        "pkg:ballerina/ballerina/lang.regexp@0.0.0",
+        "pkg:ballerina/ballerina/lang.runtime@0.0.0",
+        "pkg:ballerina/ballerina/lang.string@0.0.0",
+        "pkg:ballerina/ballerina/lang.value@0.0.0",
+        "pkg:ballerina/ballerina/log@2.17.1",
+        "pkg:ballerina/ballerina/mime@2.12.3",
+        "pkg:ballerina/ballerina/oauth2@2.15.1",
+        "pkg:ballerina/ballerina/observe@1.8.0",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:ballerina/ballerina/url@2.6.4",
+        "pkg:maven/at.yawk.lz4/lz4-java@1.11.4",
+        "pkg:maven/commons-pool.wso2/commons-pool@1.5.6.wso2v1",
+        "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.0",
+        "pkg:maven/io.ballerina.stdlib/http-native@2.18.0",
+        "pkg:maven/io.ballerina.stdlib/mime-native@2.12.2",
+        "pkg:maven/io.netty/netty-buffer@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-base@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-compression@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-dns@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-http2@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-http@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-socks@4.2.18.Final",
+        "pkg:maven/io.netty/netty-common@4.2.18.Final",
+        "pkg:maven/io.netty/netty-handler-proxy@4.2.18.Final",
+        "pkg:maven/io.netty/netty-handler-ssl-ocsp@4.2.18.Final",
+        "pkg:maven/io.netty/netty-handler@4.2.18.Final",
+        "pkg:maven/io.netty/netty-resolver-dns@4.2.18.Final",
+        "pkg:maven/io.netty/netty-resolver@4.2.18.Final",
+        "pkg:maven/io.netty/netty-tcnative-boringssl-static@2.0.84.Final",
+        "pkg:maven/io.netty/netty-tcnative-classes@2.0.84.Final",
+        "pkg:maven/io.netty/netty-transport-native-unix-common@4.2.18.Final",
+        "pkg:maven/io.netty/netty-transport@4.2.18.Final",
+        "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.85",
+        "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.85",
+        "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.85",
+        "pkg:maven/org.jvnet.mimepull/mimepull@1.9.11"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/io@1.8.2",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.value@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/io-compiler-plugin@1.8.2",
+        "pkg:maven/io.ballerina.stdlib/io-native@1.8.2"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/jwt@2.15.2",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/cache@3.10.1",
+        "pkg:ballerina/ballerina/crypto@2.13.0",
+        "pkg:ballerina/ballerina/io@1.8.2",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.int@0.0.0",
+        "pkg:ballerina/ballerina/lang.string@0.0.0",
+        "pkg:ballerina/ballerina/log@2.17.1",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:maven/io.ballerina.stdlib/jwt-native@2.15.2"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.__internal@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.object@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.array@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.__internal@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.decimal@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.int@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.__internal@0.0.0",
+        "pkg:ballerina/ballerina/lang.object@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.object@0.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.regexp@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.runtime@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.string@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.regexp@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.value@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/log@2.17.1",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/io@1.8.2",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.value@0.0.0",
+        "pkg:ballerina/ballerina/observe@1.8.0",
+        "pkg:maven/io.ballerina.stdlib/log-compiler-plugin@2.17.1",
+        "pkg:maven/io.ballerina.stdlib/log-native@2.17.1"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/mime@2.12.3",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/io@1.8.2",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.int@0.0.0",
+        "pkg:ballerina/ballerina/log@2.17.1",
+        "pkg:maven/io.ballerina.stdlib/mime-native@2.12.3",
+        "pkg:maven/jakarta.activation/jakarta.activation-api@2.0.1",
+        "pkg:maven/org.jvnet.mimepull/mimepull@1.9.11"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/oauth2@2.15.1",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/cache@3.10.1",
+        "pkg:ballerina/ballerina/crypto@2.13.0",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/log@2.17.1",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:ballerina/ballerina/url@2.6.4",
+        "pkg:maven/io.ballerina.stdlib/oauth2-native@2.15.1"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/observe@1.8.0",
+      "dependsOn": [
+        "ballerina:jar/ballerina/observe/observe-native-1.8.0.jar/bc7008ebde58ed109355ce521f843f23bb52210c9860b5eb2163c56b5a1fcd86",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.43.0",
+        "pkg:maven/io.opentelemetry/opentelemetry-sdk-common@1.65.0",
+        "pkg:maven/io.opentelemetry/opentelemetry-sdk-testing@1.65.0",
+        "pkg:maven/io.opentelemetry/opentelemetry-sdk-trace@1.65.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/os@1.10.2",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/io@1.8.2",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/io-native@1.8.0",
+        "pkg:maven/io.ballerina.stdlib/os-compiler-plugin@1.10.2",
+        "pkg:maven/io.ballerina.stdlib/os-native@1.10.2",
+        "pkg:maven/io.ballerina.stdlib/os-test-utils@1.10.2"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/task@2.11.3",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:ballerina/ballerina/uuid@1.10.1",
+        "pkg:maven/io.ballerina.stdlib/task-native@2.11.3",
+        "pkg:maven/org.quartz-scheduler/quartz@2.3.2"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/time@2.8.3",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/time-native@2.8.3"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/url@2.6.4",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/url-native@2.6.4"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/uuid@1.10.1",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/crypto@2.13.0",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.int@0.0.0",
+        "pkg:ballerina/ballerina/time@2.8.3"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/websocket@2.16.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/auth@2.14.1",
+        "pkg:ballerina/ballerina/constraint@1.7.1",
+        "pkg:ballerina/ballerina/http@2.18.0",
+        "pkg:ballerina/ballerina/io@1.8.2",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/jwt@2.15.2",
+        "pkg:ballerina/ballerina/lang.array@0.0.0",
+        "pkg:ballerina/ballerina/lang.runtime@0.0.0",
+        "pkg:ballerina/ballerina/lang.string@0.0.0",
+        "pkg:ballerina/ballerina/lang.value@0.0.0",
+        "pkg:ballerina/ballerina/log@2.17.1",
+        "pkg:ballerina/ballerina/oauth2@2.15.1",
+        "pkg:ballerina/ballerina/time@2.8.3",
+        "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.0",
+        "pkg:maven/io.ballerina.stdlib/http-native@2.18.0",
+        "pkg:maven/io.ballerina.stdlib/mime-native@2.12.2",
+        "pkg:maven/io.ballerina.stdlib/websocket-native@2.16.0",
+        "pkg:maven/io.netty/netty-buffer@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-base@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-compression@4.2.18.Final",
+        "pkg:maven/io.netty/netty-codec-http@4.2.18.Final",
+        "pkg:maven/io.netty/netty-common@4.2.18.Final",
+        "pkg:maven/io.netty/netty-handler-proxy@4.2.18.Final",
+        "pkg:maven/io.netty/netty-handler@4.2.18.Final",
+        "pkg:maven/io.netty/netty-resolver@4.2.18.Final",
+        "pkg:maven/io.netty/netty-transport@4.2.18.Final"
+      ]
+    },
+    {
+      "ref": "pkg:maven/at.yawk.lz4/lz4-java@1.11.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.jayway.jsonpath/json-path@2.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-pool.wso2/commons-pool@1.5.6.wso2v1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.lib/jsondata-native@1.1.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/auth-native@2.14.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/cache-native@3.10.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/crypto-native@2.13.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/file-native@1.14.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/graphql-commons@1.19.22",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/graphql-native@1.19.22",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/http-native@2.18.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/io-compiler-plugin@1.8.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/io-native@1.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/io-native@1.8.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/jwt-native@2.15.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/log-compiler-plugin@2.17.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/log-native@2.17.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/mime-native@2.12.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/mime-native@2.12.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/oauth2-native@2.15.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/os-compiler-plugin@1.10.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/os-native@1.10.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/os-test-utils@1.10.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/task-native@2.11.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/time-native@2.8.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/url-native@2.6.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/websocket-native@2.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-buffer@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-base@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-compression@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-dns@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-http2@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-http@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-codec-socks@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-common@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-handler-proxy@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-handler-ssl-ocsp@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-handler@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-resolver-dns@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-resolver@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-tcnative-boringssl-static@2.0.84.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-tcnative-classes@2.0.84.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-transport-native-unix-common@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.netty/netty-transport@4.2.18.Final",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.43.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-common@1.65.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-testing@1.65.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-trace@1.65.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.activation/jakarta.activation-api@2.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.minidev.json/accessors-smart@2.4.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/net.minidev.json/json-smart@2.4.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcpg-jdk18on@1.85",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcpkix-jdk18on@1.85",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.85",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.bouncycastle/bcutil-jdk18on@1.85",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jvnet.mimepull/mimepull@1.9.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.quartz-scheduler/quartz@2.3.2",
+      "dependsOn": []
+    }
+  ]
+}
