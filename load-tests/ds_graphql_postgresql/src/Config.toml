@@ -1,0 +1,9 @@
+[ds_graphql_postgresql]
+host = "perf-db"
+port = 5432
+user = "postgres"
+password = "password"
+database = "perf"
+
+[ds_graphql_postgresql.dataserviceConfig]
+port = 9090
