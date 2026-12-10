@@ -1,7 +1,7 @@
 [package]
 org = "ballerina"
 name = "dataservice.graphql"
-version = "0.1.0"
+version = "1.0.0"
 authors = ["Ballerina"]
 keywords = ["dataservice", "persist", "graphql", "Type/Library", "Area/Database", "Name/Data Service GraphQL"]
 repository = "https://github.com/ballerina-platform/module-ballerina-dataservice.graphql"
