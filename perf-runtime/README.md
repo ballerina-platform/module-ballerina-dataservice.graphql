@@ -2,6 +2,9 @@
 
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
+- 1.19.30: `master` (e4c32b71) with both alternatives to #2629, 6eea3257 and c8de1577 merged (`_gq_o3`).
+- 1.19.29: `master` (e4c32b71) with field getters in the parent's strand, c8de1577 (#2641, `_gq_o2`).
+- 1.19.28: `master` (e4c32b71) with direct calls without the field object, 6eea3257 (#2640, `_gq_o1`).
 - 1.19.27: `master` (eebae294) with #2629 at c4574163, for a service with `inline` (`_gq_bi`) and without (`_gq_bn`).
 - 1.19.26: `master` (eebae294) with #2634 at 662a386d and #2632 at 07dd1d2f (`_gq_bt`).
 - 1.19.25: `master` (eebae294) with #2634 at 662a386d (`_gq_bp`).
