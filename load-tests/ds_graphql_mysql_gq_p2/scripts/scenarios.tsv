@@ -1,0 +1,2 @@
+get_by_key_np	POST	/graphql	{"query": "query Q($id: Int!) { salesOrder(id: $id) { id status total customerId } }", "variables": {"id": ${__Random(1,ORDERS)}}}
+list_20_np	POST	/graphql	{"query": "query Q($offset: Int!) { salesOrders(size: 20, offset: $offset) { items { id status total customerId } hasMore } }", "variables": {"offset": ${__Random(0,1000)}}}

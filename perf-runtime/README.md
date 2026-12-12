@@ -2,6 +2,7 @@
 
 The packages under `bala/` are builds of `ballerina/graphql` (module-ballerina-graphql):
 
+- `_gq_p0`, `_gq_p1`, `_gq_p2`, `_gq_p3` and `_gq_pi` run the queries of `_gq_b0`, `_gq_o1`, `_gq_o2`, `_gq_o3` and `_gq_bi` on the same engines, without the computed `placedOn` field.
 - 1.19.30: `master` (e4c32b71) with both alternatives to #2629, 6eea3257 and c8de1577 merged (`_gq_o3`).
 - 1.19.29: `master` (e4c32b71) with field getters in the parent's strand, c8de1577 (#2641, `_gq_o2`).
 - 1.19.28: `master` (e4c32b71) with direct calls without the field object, 6eea3257 (#2640, `_gq_o1`).
