@@ -527,7 +527,7 @@ modules = [
 
 [[package]]
 org = "wso2"
-name = "ds_graphql_mysql_gq_o2"
+name = "ds_graphql_mysql_gq_p2"
 version = "0.0.1"
 dependencies = [
 	{org = "ballerina", name = "dataservice"},
